@@ -1,16 +1,66 @@
-## Hi there 👋
+# Bonjour, je suis Johann Paul 👋
 
-<!--
-**johannpaul-ai/johannpaul-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Scientist | IBM i Modernization | AI & RAG Solutions
 
-Here are some ideas to get you started:
+Je suis un professionnel québécois spécialisé dans :
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- IBM i (AS/400)
+- Intelligence artificielle générative
+- Retrieval-Augmented Generation (RAG)
+- IBM Watsonx
+- Data Science
+- Python
+- Modernisation applicative
+
+---
+
+## 🚀 Projet vedette
+
+### IBM i Watsonx RAG Assistant
+
+Assistant conversationnel basé sur une architecture RAG permettant de faciliter l'accès aux connaissances d'entreprise et de soutenir les initiatives de modernisation IBM i.
+
+Technologies :
+
+- IBM i
+- RPG
+- SQL
+- Python
+- LangChain
+- ChromaDB
+- Watsonx
+- Streamlit
+
+---
+
+## 🌐 Présence en ligne
+
+Site Web :
+
+https://goai123.quebec
+
+LinkedIn :
+
+https://www.linkedin.com/in/johan-paul-25a4
+
+GitHub :
+
+https://github.com/johannpaul-ai
+
+---
+
+## 💡 Centres d'intérêt
+
+- IBM i Modernization
+- Enterprise AI
+- Knowledge Management
+- Data Science
+- Watsonx
+- Business Analytics
+- AI Products
+
+---
+
+## 🎯 Objectif 2027
+
+Développer des solutions IA pratiques combinant IBM i, modernisation applicative et intelligence artificielle générative pour aider les organisations à valoriser leurs connaissances d'entreprise.
